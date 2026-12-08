@@ -1,0 +1,6 @@
+g++ -std=c++11 "code file name" -o "Code file name .exe " -lws2_32
+.\"file.exe"
+
+eg
+g++ -std=c++11 7_selective_repeat.cpp -o 7_selective_repeat.exe -lws2_32
+.\7_selective_repeat.exe
